@@ -228,7 +228,7 @@ main:focus { outline: none; }
 .post circle:first-child { fill: var(--guadua); stroke: var(--carbon); stroke-width: 2; }
 .post circle:last-child { fill: var(--arena); stroke: var(--cafe); stroke-width: 1.5; }
 .plan__area { fill: var(--carbon); font: 700 46px var(--titulos); }
-.innovation__points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem clamp(1.5rem, 4vw, 4rem); margin-top: clamp(3rem, 6vw, 5rem); }
+.innovation__points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem clamp(1.5rem, 4vw, 4rem); margin-top: clamp(3rem, 6vw, 5rem); }
 .innovation__points .icon { width: 4.5rem; height: 4.5rem; margin-bottom: 1rem; color: var(--verde); stroke-width: 2; }
 .innovation__points p { margin-top: .5rem; }
 
@@ -264,7 +264,6 @@ main:focus { outline: none; }
 .road__hills { position: absolute; left: 0; top: 0; width: 100%; height: clamp(9rem, 22vw, 21rem); max-width: none; }
 .road__lane { grid-area: 2 / 1; width: 100vw; margin-left: calc(50cqw - 50vw); position: absolute; left: 50%; translate: -50% 0; margin: 0; height: clamp(5.5rem, 9vw, 8.5rem); }
 .road__lane::before { content: ""; position: absolute; inset: 22% 0 30%; background: #B98E58; border-block: 3px solid var(--carbon); }
-.road__lane::after { content: ""; position: absolute; inset: 47% 0 auto; border-top: 4px dashed var(--arena); }
 .jeep { position: absolute; left: 0; bottom: 34%; width: clamp(9rem, 16vw, 15rem); transform: translateX(calc(var(--go, .5) * (100vw - 100%))); overflow: visible; }
 .wheel { rotate: calc(var(--go, 0) * 2160deg); }
 .anim .is-visible .jeep__body { animation: brinco .5s ease-in-out infinite alternate; }
